@@ -1,0 +1,1 @@
+ [Key.cmd] n [Key.enter] hi [Key.space] this [Key.space] is [Key.space] ujjab [Key.backspace] va; [Key.backspace] l. [Key.ctrl_l]  [Key.backspace] ujjaval [Key.esc] 

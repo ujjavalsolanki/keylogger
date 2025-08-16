@@ -1,0 +1,1 @@
+I developed a basic keylogger using Python and the pynput library to capture keystrokes in real time. The project demonstrates how input streams can be logged locally and stored in a text file. It was created purely for learning and ethical purposes to understand how attackers exploit keystroke logging and to explore possible countermeasures.
